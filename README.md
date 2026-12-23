@@ -140,7 +140,7 @@ philosophy: "자동화할 수 있는 건 자동화하고, 관찰할 수 없는 �
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=developer-joon&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=4FC3F7&line=4FC3F7&point=ffffff)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Activity Graph](./assets/activity.svg)](https://github.com/developer-joon#year-list-container)
 
 </div>
 
