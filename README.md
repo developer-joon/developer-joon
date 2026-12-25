@@ -146,6 +146,16 @@ philosophy: "자동화할 수 있는 건 자동화하고, 관찰할 수 없는 �
 
 ---
 
+## 💖 Support
+
+<div align="center">
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/developer-joon)
+
+</div>
+
+---
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
