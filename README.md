@@ -14,6 +14,13 @@
 
 ---
 
+## Projects
+
+- [Nextick](https://github.com/developer-joon/Nextick) — 계획을 알맞은 시점에 알려주는 앱
+- [output](https://github.com/developer-joon/output) — Creator Micro 2의 키 LED로 AI 작업 상태를 표시하는 macOS 앱
+- [capital-flow-map](https://github.com/developer-joon/capital-flow-map) — 자금 흐름 데이터 수집과 시각화
+- [elasticsearch-plugin-template](https://github.com/developer-joon/elasticsearch-plugin-template) — Elasticsearch 플러그인 개발용 예제
+
 ## 🏢 Work Experience
 
 <div align="center">
@@ -21,7 +28,7 @@
 | | 회사 | 역할 |
 |:---:|:---|:---|
 | 🔵 | **CJ ENM** *(현재)* | AI Engineer / Platform Architecture ( DevOps / SRE / Tech Support ) |
-| ⚪ | **이랜드 이노플** | Display Backend Deveploer / Search Engineer  |
+| ⚪ | **이랜드 이노플** | Display Backend Developer / Search Engineer  |
 | ⚪ | **다나와** | Search Engineer |
 | ⚪ | **지앤클라우드** | Cloud / DevOps Engineer / Search Engineer / BlockChain(Solidity, web3.js) Developer |
 
